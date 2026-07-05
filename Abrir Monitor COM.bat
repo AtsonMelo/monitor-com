@@ -1,2 +1,2 @@
 @echo off
-powershell -NoExit -ExecutionPolicy Bypass -File "C:\Users\atson\Documents\MonitorCOM\monitor_com.ps1"
+powershell -NoExit -ExecutionPolicy Bypass -File "%~dp0monitor_com.ps1"
